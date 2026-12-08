@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إلى أبي الغالي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <!-- رأس الصفحة -->
+    <header class="hero">
+      <div class="badge">تاج رأسي وقدوتي</div>
+      <h1>إلى أبي الغالي</h1>
+      <p class="subtitle">مسندي ورفيق كل دربي.. والسبب الوحيد بعد فضل ربي إني أوصل للمكان اللي أنا فيه</p>
+    </header>
+
+    <!-- معرض الصور الثلاث -->
+    <section class="gallery">
+      <div class="photo-card">
+        <img src="photo1.jpg" alt="أبي الغالي 1" />
+        <span>قدوتي وسندي</span>
+      </div>
+      <div class="photo-card">
+        <img src="photo2.jpg" alt="أبي الغالي 2" />
+        <span>رفيق الدرب</span>
+      </div>
+      <div class="photo-card">
+        <img src="photo3.jpg" alt="أبي الغالي 3" />
+        <span>فخري واعتزازي</span>
+      </div>
+    </section>
+
+    <!-- الرسالة -->
+    <main class="letter-card">
+      <div class="quote-icon">❝</div>
+      <p>
+        يعلم ربنا إني من غيرك ولا حاجة مهما حصل.. ربنا يخليك ليا يا أغلى حاجة في حياتي، ودي حاجة بسيطة قوي أقدر أقدمهالك.
+      </p>
+      <p>
+        والله يا أبي إن اللغة العربية بـ 28 حرفًا كلهم ميكفوش وصفك ولا فضلك عليا بعد ربنا، أنا لو عشت عمري كله أرد ليك اللي عملته معايا عمري ما أوفيك حقك.
+      </p>
+      <p>
+        والله ما بي من خير أنعم الله عليّ به إلا أنت وأمي سببًا فيه. أدامك الله لي يا كل ما أملك، وجعل كل أيامك سعادة كما دائمًا أسعدتني، ورحمك الله كما ربيتني صغيرًا.
+      </p>
+      <p class="highlight-text">
+        بتمنى من ربي يجعلني في أعلى المناصب لأجل قرة عينك بي.
+      </p>
+      <div class="signature">ابنك المحب: يوسف</div>
+    </main>
+
+    <!-- زر الدعاء التفاعلي -->
+    <div class="action-area">
+      <button id="prayerBtn" onclick="showPrayer()">اضغط هنا لدعاء من القلب 🤲</button>
+      <div id="prayerBox" class="prayer-box hidden">
+        <p>
+          "اللهم احفظ أبي وأمي، وبارك في عمرهما وصحتهما وعافيتهما، وارزقني برّهما، واجعلني دائمًا مصدر فخر وسعادة وقرة عين لهما في الدنيا والآخرة."
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showPrayer() {
+      const box = document.getElementById('prayerBox');
+      const btn = document.getElementById('prayerBtn');
+      box.classList.remove('hidden');
+      box.classList.add('show');
+      btn.textContent = 'اللهم آمين يا رب العالمين ✨';
+    }
+  </script>
+
+</body>
+</html>
